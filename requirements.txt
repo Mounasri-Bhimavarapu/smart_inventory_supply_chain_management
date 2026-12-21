@@ -1,0 +1,8 @@
+fastapi==0.115.12
+uvicorn[standard]==0.34.2
+mysql-connector-python==9.2.0
+python-dotenv==1.0.1
+pydantic[email]==2.11.4
+python-jose[cryptography]==3.4.0
+bcrypt==4.0.1
+command to run ------>>  python -m uvicorn app.main:app --host 127.0.0.1 --port 8001
